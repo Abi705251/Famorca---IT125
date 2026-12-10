@@ -18,7 +18,7 @@
     <p id="attempts">attempts Left: 3</p>
 
     <button onclick="login()" id="loginButton">Login</button>
-
+ 
     <script>
 
     let correctUsername = "Abi";
@@ -35,7 +35,7 @@
        let button =document.getElementById("loginButton");
 
        if (username === correctUsername && password === correctPassword){
-        message.innerHTML="Login Successful!";
+        message.innerHTML="Login Successful!"; 
         message.style.color="blue";
         button.disabled=true;
 
@@ -49,7 +49,7 @@
         attemptDisplay.innerHTML="Attempts Left: " + attempts;
 
         if (attempts === 0 ) {
-            message.innerHTML="Your Account is lockled!";
+            message.innerHTML="You have reached 3 attempts";
             button.disabled=true;
         }
        }
